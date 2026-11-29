@@ -15,8 +15,20 @@
   <meta property="og:title" content="Antoine Jamme · Mechanical Engineer, Robotics Hardware">
   <meta property="og:description" content="Precision hardware, from wafer-handling robots in ISO Class 1 fabs to wearables that teach robots.">
   <meta property="og:url" content="https://antoinejamme.github.io/">
-  <meta property="og:image" content="https://antoinejamme.github.io/images/hardware.PNG">
+  <meta property="og:site_name" content="Antoine Jamme">
+  <meta property="og:locale" content="en_US">
+  <meta property="profile:first_name" content="Antoine">
+  <meta property="profile:last_name" content="Jamme">
+  <meta property="og:image" content="https://antoinejamme.github.io/images/og.jpg">
+  <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="OMGrab head-mounted camera unit on a strap, cabled to its compute and battery pack, on a wooden table">
   <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Antoine Jamme · Mechanical Engineer, Robotics Hardware">
+  <meta name="twitter:description" content="Precision hardware, from wafer-handling robots in ISO Class 1 fabs to wearables that teach robots.">
+  <meta name="twitter:image" content="https://antoinejamme.github.io/images/og.jpg">
+  <meta name="twitter:image:alt" content="OMGrab head-mounted camera unit on a strap, cabled to its compute and battery pack, on a wooden table">
 
   <link rel="icon" href="/images/favicon.svg" type="image/svg+xml">
   <link rel="icon" href="/images/favicon-32x32.png" sizes="32x32" type="image/png">
@@ -24,26 +36,73 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+  <!-- Fonts load without blocking first paint; system fallbacks show until they arrive -->
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"></noscript>
   <link rel="stylesheet" href="/styles.css">
+  <link rel="preload" as="image" href="/images/profile.webp" type="image/webp">
 
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "Person",
-    "name": "Antoine Jamme",
-    "jobTitle": "Mechanical Engineer & Co-founder",
-    "worksFor": [{"@type": "Organization", "name": "OMGrab Inc."}, {"@type": "Organization", "name": "Fortrend Engineering Corporation"}],
-    "alumniOf": [
-      {"@type": "CollegeOrUniversity", "name": "University of California, Berkeley"},
-      {"@type": "CollegeOrUniversity", "name": "Arts et Métiers ParisTech"}
-    ],
-    "address": {"@type": "PostalAddress", "addressLocality": "San Jose", "addressRegion": "CA", "addressCountry": "US"},
-    "email": "antoinejamme@mail.com",
-    "url": "https://antoinejamme.github.io",
-    "image": "https://antoinejamme.github.io/images/profile.jpg",
-    "sameAs": ["https://www.linkedin.com/in/antoine-jamme/", "https://github.com/AntoineJamme"],
-    "knowsAbout": ["Mechanical Engineering", "Semiconductor Automation", "Wafer Handling", "Robotics Hardware Design", "CAD Design", "FEA", "Hardware Prototyping"]
+    "@graph": [
+      {
+        "@type": "ProfilePage",
+        "@id": "https://antoinejamme.github.io/#page",
+        "url": "https://antoinejamme.github.io/",
+        "name": "Antoine Jamme · Mechanical Engineer, Robotics Hardware",
+        "inLanguage": "en-US",
+        "dateModified": "2026-11-29",
+        "primaryImageOfPage": {"@type": "ImageObject", "url": "https://antoinejamme.github.io/images/og.jpg", "width": 1200, "height": 630},
+        "mainEntity": {"@id": "https://antoinejamme.github.io/#person"}
+      },
+      {
+        "@type": "Person",
+        "@id": "https://antoinejamme.github.io/#person",
+        "name": "Antoine Jamme",
+        "givenName": "Antoine",
+        "familyName": "Jamme",
+        "jobTitle": ["Mechanical Engineer", "Co-founder & Hardware Engineer"],
+        "worksFor": [
+          {"@type": "Organization", "name": "OMGrab Inc."},
+          {"@type": "Organization", "name": "Fortrend Engineering Corporation"}
+        ],
+        "alumniOf": [
+          {"@type": "CollegeOrUniversity", "name": "University of California, Berkeley", "sameAs": "https://www.berkeley.edu"},
+          {"@type": "CollegeOrUniversity", "name": "Arts et Métiers ParisTech", "sameAs": "https://artsetmetiers.fr"}
+        ],
+        "hasCredential": [
+          {"@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "M.Eng. in Mechanical Engineering"},
+          {"@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "B.S. in Industrial Engineering"}
+        ],
+        "address": {"@type": "PostalAddress", "addressLocality": "San Jose", "addressRegion": "CA", "addressCountry": "US"},
+        "email": "mailto:antoinejamme@mail.com",
+        "url": "https://antoinejamme.github.io/",
+        "image": "https://antoinejamme.github.io/images/profile.jpg",
+        "sameAs": [
+          "https://www.linkedin.com/in/antoine-jamme/",
+          "https://github.com/AntoineJamme"
+        ],
+        "knowsAbout": ["Mechanical Engineering", "Semiconductor Automation", "Wafer Handling", "EFEM", "SCARA Robotics", "ISO Class 1 Cleanroom Design", "GD&T", "FEA", "Robotics Hardware Design", "Egocentric Data Collection", "Hardware Prototyping"]
+      },
+      {
+        "@type": "ScholarlyArticle",
+        "@id": "https://arxiv.org/abs/2603.11383",
+        "headline": "Vision-Based Hand Shadowing for Robotic Manipulation via Inverse Kinematics",
+        "url": "https://arxiv.org/abs/2603.11383",
+        "sameAs": "https://doi.org/10.48550/arXiv.2603.11383",
+        "datePublished": "2026-03-11",
+        "publisher": {"@type": "Organization", "name": "arXiv"},
+        "about": ["Robotics", "Artificial Intelligence"],
+        "abstract": "Offline hand shadowing and retargeting from a single egocentric RGB-D camera: detect hand landmarks, deproject them to 3D, transform frames, and solve damped-least-squares inverse kinematics to drive a 6-DOF robot.",
+        "author": [
+          {"@type": "Person", "name": "Hendrik Chiche"},
+          {"@id": "https://antoinejamme.github.io/#person"},
+          {"@type": "Person", "name": "Trevor Rigoberto Martinez"}
+        ]
+      }
+    ]
   }
   </script>
 </head>
@@ -81,11 +140,27 @@
         </div>
         <figure class="hero__fig">
           <div class="frame">
-            <img src="/images/profile.jpg" alt="Portrait of Antoine Jamme" width="300" height="300">
-            <span class="dim-h" aria-hidden="true"><span>300</span></span>
-            <span class="dim-v" aria-hidden="true"><span>300</span></span>
+            <img src="/images/profile.webp" alt="Portrait of Antoine Jamme" width="300" height="300">
+            <span class="dim-h" aria-hidden="true"><span class="basic">300</span></span>
+            <span class="dim-v" aria-hidden="true"><span class="basic">300</span></span>
+            <span class="datum datum--a" aria-hidden="true"><span class="datum__box">A</span></span>
+            <span class="datum datum--b" aria-hidden="true"><span class="datum__box">B</span></span>
           </div>
-          <figcaption class="label">Fig. 0 · A. Jamme</figcaption>
+          <div class="fcf-stack" aria-hidden="true">
+            <!-- Flatness 0.01 -->
+            <span class="fcf">
+              <span class="fcf__cell fcf__sym"><svg viewBox="0 0 16 16"><path d="M3 11.5 L6.5 4.5 H13 L9.5 11.5 Z"/></svg></span>
+              <span class="fcf__cell">0.01</span>
+            </span>
+            <!-- Position Ø0.05 (M) | A | B -->
+            <span class="fcf">
+              <span class="fcf__cell fcf__sym"><svg viewBox="0 0 16 16"><circle cx="8" cy="8" r="4.2"/><path d="M8 1.5 V14.5 M1.5 8 H14.5"/></svg></span>
+              <span class="fcf__cell">⌀0.05<span class="fcf__mod">M</span></span>
+              <span class="fcf__cell">A</span>
+              <span class="fcf__cell">B</span>
+            </span>
+          </div>
+          <figcaption class="label">Fig. 0 · A. Jamme · Tol. per ASME Y14.5</figcaption>
         </figure>
       </div>
 
@@ -147,7 +222,7 @@
           </summary>
           <div class="part__body">
             <figure class="part__fig">
-              <img src="/images/hardware.PNG" alt="OMGrab head-mounted camera module on a strap, connected by cable to a compute and battery box" loading="lazy" width="1152" height="648">
+              <img src="/images/omgrab-rig.webp" alt="OMGrab head-mounted camera module on a strap, connected by cable to a compute and battery box" loading="lazy" width="1152" height="648">
               <figcaption class="label">Fig. 1 · Camera head unit + compute/battery pack</figcaption>
             </figure>
             <div class="part__text">
@@ -172,7 +247,7 @@
           </summary>
           <div class="part__body">
             <figure class="part__fig">
-              <img src="/images/EFEM.gif" alt="Lamina 200mm wafer sorter transferring wafers" loading="lazy" width="500" height="281">
+              <img src="/images/efem.webp" alt="Lamina 200mm wafer sorter transferring wafers" loading="lazy" width="500" height="281">
               <figcaption class="label">Fig. 2 · Lamina EFEM in operation</figcaption>
             </figure>
             <div class="part__text">
@@ -198,7 +273,7 @@
           </summary>
           <div class="part__body">
             <figure class="part__fig">
-              <img src="/images/KLA.jpg" alt="KLA-Tencor FlashScan reticle blank inspection system" loading="lazy" width="400" height="300">
+              <img src="/images/kla.webp" alt="KLA-Tencor FlashScan reticle blank inspection system" loading="lazy" width="400" height="300">
               <figcaption class="label">Fig. 3 · FlashScan system</figcaption>
             </figure>
             <div class="part__text">
@@ -224,7 +299,7 @@
           </summary>
           <div class="part__body">
             <figure class="part__fig">
-              <img src="/images/berkeley.jpg" alt="Lawrence Berkeley National Laboratory" loading="lazy" width="400" height="300">
+              <img src="/images/berkeley.webp" alt="Lawrence Berkeley National Laboratory" loading="lazy" width="400" height="300">
               <figcaption class="label">Fig. 4 · Lawrence Berkeley National Lab</figcaption>
             </figure>
             <div class="part__text">
@@ -249,7 +324,7 @@
           </summary>
           <div class="part__body">
             <figure class="part__fig">
-              <img src="/images/Baumatix.jpg" alt="Baumatix automated building construction" loading="lazy" width="400" height="300">
+              <img src="/images/baumatix.webp" alt="Baumatix automated building construction" loading="lazy" width="400" height="300">
               <figcaption class="label">Fig. 5 · Factory-built building sections</figcaption>
             </figure>
             <div class="part__text">
@@ -275,7 +350,7 @@
           </summary>
           <div class="part__body">
             <figure class="part__fig">
-              <img src="/images/INT.jpg" alt="INT Design Construction residential project" loading="lazy" width="400" height="300">
+              <img src="/images/int.webp" alt="INT Design Construction residential project" loading="lazy" width="400" height="300">
               <figcaption class="label">Fig. 6 · Residential project, wine country</figcaption>
             </figure>
             <div class="part__text">
